@@ -1,5 +1,7 @@
 # EOS-scripts-public
 
+> **Origin:** based on [philippebureau/EOS-scripts-public](https://github.com/philippebureau/EOS-scripts-public) by Philippe Bureau (Arista Networks). I added SWIX packaging, release automation and new scripts. Original commit history is preserved.
+
 EOS scripts that can be used manually or in conjunction with event-handler.
 
 ## Installation
